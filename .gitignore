@@ -1,0 +1,5 @@
+node_modules/
+.env
+uploads/
+data/voices.json
+data/tts_records.json
